@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>习近平经济思想期末复习资料｜复习冒险版</title>
+<style>
+:root{
+  --red:#b5121b;--deep:#7f0d12;--gold:#d8aa4b;--cream:#fff7e8;--paper:#fffdf8;
+  --ink:#241b18;--muted:#7a6a61;--line:#ecd9c4;--shadow:0 18px 42px rgba(84,20,12,.13);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:"Microsoft YaHei","PingFang SC","Noto Sans SC",Arial,sans-serif;
+  color:var(--ink);line-height:1.85;background:
+  radial-gradient(circle at 8% 0%,rgba(216,170,75,.25),transparent 32%),
+  radial-gradient(circle at 92% 8%,rgba(181,18,27,.14),transparent 28%),
+  linear-gradient(135deg,#fff6e8,#fffdf8 45%,#fff1df);
+}
+.layout{display:grid;grid-template-columns:285px minmax(0,1fr);min-height:100vh}
+aside{position:sticky;top:0;height:100vh;overflow:auto;padding:22px 18px;background:linear-gradient(180deg,#8d1017,#b5121b 58%,#7f0d12);color:#fff;box-shadow:8px 0 30px rgba(84,16,16,.18);z-index:10}
+.brand{display:flex;gap:12px;align-items:center;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,.22)}
+.brand svg{width:58px;height:58px;flex:none}
+.brand h1{font-size:18px;line-height:1.35;margin:0}.brand p{font-size:12px;color:#ffe7bd;margin:4px 0 0}
+.search{width:100%;border:0;border-radius:12px;padding:10px 12px;margin:16px 0 8px;outline:none}
+.nav-title{font-size:13px;color:#ffe7bd;margin:14px 0 8px}
+.toc a{display:block;color:#fff;text-decoration:none;font-size:14px;margin:5px 0;padding:8px 10px;border-radius:12px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.1)}
+.toc a:hover{background:rgba(255,255,255,.18)}
+.tools{display:grid;gap:8px;margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.22)}
+button{border:0;border-radius:12px;padding:10px 12px;font-weight:800;cursor:pointer;background:#fff8ec;color:#8f1017;box-shadow:0 8px 18px rgba(0,0,0,.12)}
+button.secondary{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.25);box-shadow:none}
+main{padding:34px clamp(22px,4vw,58px) 70px}
+.hero{border-radius:30px;padding:38px;background:linear-gradient(135deg,#a80f18,#c91d26 48%,#7e0e12);box-shadow:var(--shadow);color:white;display:grid;grid-template-columns:1.25fr .75fr;gap:22px;align-items:center;overflow:hidden;position:relative}
+.hero h2{font-size:38px;line-height:1.25;margin:0 0 12px;color:#ffd66b;text-shadow:0 3px 12px rgba(0,0,0,.22)}.hero p{color:#ffe8c9;margin:0}
+.pill{display:inline-block;border-radius:999px;padding:6px 12px;margin:16px 8px 0 0;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.23);font-size:13px;color:#fff8ef}
+.xiaohei{width:min(320px,100%);justify-self:center;filter:drop-shadow(0 18px 20px rgba(0,0,0,.22))}
+.notice{margin:22px 0;padding:16px 18px;border-radius:18px;background:#fff1cf;border:1px solid #edcd8a;color:#5d3b0d}
+.section{margin-top:30px;border-radius:26px;overflow:hidden;background:rgba(255,255,255,.78);border:1px solid var(--line);box-shadow:var(--shadow)}
+.section-header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:20px 24px;background:linear-gradient(90deg,#fff7ea,#fffdf8);border-bottom:1px solid var(--line)}
+.section-title{display:flex;gap:12px;align-items:center}.section-title svg{width:46px;height:46px}
+h2{margin:0;color:#8f1017;font-size:25px}.section-body{padding:22px 24px}
+.card{border:1px solid #ecd8c4;border-radius:20px;padding:18px 20px;margin:16px 0;background:var(--paper);box-shadow:0 10px 22px rgba(83,33,14,.06)}
+.card h3{font-size:18px;margin:0 0 10px;color:#7d0d12;line-height:1.5}
+.tag{display:inline-block;font-size:12px;font-weight:800;color:#8c5a12;background:#fff0c8;border:1px solid #efd28e;border-radius:999px;padding:2px 8px;margin-left:6px}
+.exam{display:inline-block;font-size:12px;font-weight:800;color:#fff;background:#b5121b;border-radius:999px;padding:2px 8px;margin-left:6px}
+ol{list-style:none;counter-reset:item;margin:8px 0 0;padding-left:0}
+ol>li{counter-increment:item;margin:7px 0;padding-left:2.25em;position:relative}
+ol>li::before{content:"（" counter(item) "）";position:absolute;left:0;color:#9b141c;font-weight:900}
+strong{color:#b5121b;background:linear-gradient(transparent 62%,rgba(216,170,75,.30) 0);padding:0 2px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.mini{border-radius:16px;padding:14px;background:#fff8ec;border:1px solid #edd9bd;text-align:center;font-weight:800;color:#7d0d12}
+.editing [contenteditable="true"]{outline:2px dashed rgba(181,18,27,.36);outline-offset:4px}
+#editHint{position:fixed;right:18px;bottom:18px;background:#231815;color:#fff;padding:10px 14px;border-radius:999px;font-size:13px;box-shadow:0 12px 28px rgba(0,0,0,.22);z-index:30;display:none}
+.hidden{display:none!important}mark{background:#ffe08b;border-radius:4px;padding:0 2px}
+footer{margin-top:28px;text-align:center;color:#7a6a61;font-size:13px}
+@media(max-width:980px){.layout{display:block}aside{position:relative;height:auto}.hero{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}}
+@media print{aside,#editHint{display:none!important}.layout{display:block}main{padding:0}.hero,.section,.card{box-shadow:none}.card{break-inside:avoid}body{background:white}}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside>
+  <div class="brand">
+    <svg viewBox="0 0 120 120" aria-hidden="true">
+      <circle cx="60" cy="62" r="42" fill="#17120f"/>
+      <path d="M27 38 L43 12 L53 45 Z" fill="#17120f"/>
+      <path d="M93 38 L77 12 L67 45 Z" fill="#17120f"/>
+      <circle cx="45" cy="60" r="5" fill="#fff7e8"/><circle cx="76" cy="60" r="5" fill="#fff7e8"/>
+      <path d="M50 78 Q60 86 70 78" stroke="#fff7e8" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <rect x="35" y="91" width="50" height="14" rx="7" fill="#d8aa4b"/>
+    </svg>
+    <div><h1>习经济复习资料</h1><p>复习冒险版 · 可编辑</p></div>
+  </div>
+  <input id="searchBox" class="search" placeholder="搜索：新质生产力 / 四个必须">
+  <div class="nav-title">题型导航</div>
+  <nav class="toc">
+    <a href="#logic">修正逻辑</a>
+    <a href="#terms">一、名词解释</a>
+    <a href="#short">二、简答题</a>
+    <a href="#essay">三、论述题</a>
+    <a href="#material">四、材料题</a>
+    <a href="#bonus">五会热点补给站</a>
+    <a href="#corecheck">主线课件补漏包</a>
+    <a href="#last">考前速背</a>
+  </nav>
+  <div class="tools">
+    <button id="toggleEdit">开启编辑模式</button>
+    <button class="secondary" id="saveBtn">保存到本浏览器</button>
+    <button class="secondary" id="downloadBtn">下载当前版本</button>
+    <button class="secondary" onclick="window.print()">打印 / 另存 PDF</button>
+    <button class="secondary" id="resetBtn">清除本地保存</button>
+  </div>
+</aside>
+
+<main>
+  <section class="hero">
+    <div>
+      <h2>习近平经济思想<br>期末复习资料</h2>
+      <p>小黑已经打开复习地图：先收集概念卡，再攻克条目关，最后挑战材料题 Boss。</p>
+      <span class="pill">范围：导论、1、2、3、5、6、7、8、9、13章</span>
+      <span class="pill">概念卡</span>
+      <span class="pill">条目关</span>
+    </div>
+    <svg class="xiaohei" viewBox="0 0 360 260" aria-label="小黑复习插画">
+      <circle cx="180" cy="130" r="112" fill="rgba(255,248,236,.22)"/>
+      <path d="M104 104 L129 58 L144 113 Z" fill="#17120f"/><path d="M256 104 L231 58 L216 113 Z" fill="#17120f"/>
+      <circle cx="180" cy="132" r="78" fill="#17120f"/>
+      <circle cx="153" cy="127" r="7" fill="#fff8ec"/><circle cx="207" cy="127" r="7" fill="#fff8ec"/>
+      <path d="M162 154 Q180 168 198 154" stroke="#fff8ec" stroke-width="7" fill="none" stroke-linecap="round"/>
+      <rect x="99" y="180" width="162" height="45" rx="12" fill="#fff7e8" stroke="#d8aa4b" stroke-width="4"/>
+      <path d="M180 181 L180 224" stroke="#d8aa4b" stroke-width="3"/>
+      <text x="180" y="209" text-anchor="middle" fill="#7f0d12" font-size="18" font-weight="900">背概念</text>
+      <path d="M72 86 Q48 56 70 36" stroke="#f5d08a" stroke-width="8" fill="none" stroke-linecap="round"/>
+      <path d="M288 86 Q314 56 292 36" stroke="#f5d08a" stroke-width="8" fill="none" stroke-linecap="round"/>
+    </svg>
+  </section>
+
+  <div class="notice">
+    <strong>亲爱的冒险家，欢迎来到“习近平经济思想期末复习”备战大厅！</strong>
+    接下来，小黑将和你一起遨游在思政知识的海洋里：先捡起概念卡，再闯过条目关，最后挑战材料题 Boss。复习不完也没关系，尽力就好；能多背一点是一点，能多记一句是一句。稳住，我们不和焦虑硬刚，我们和知识点慢慢周旋。祝你好运爆棚，考试嘎嘎乱杀！
+  </div>
+
+  <section class="section" id="logic">
+    <div class="section-header"><div class="section-title">
+      <svg viewBox="0 0 80 80"><circle cx="40" cy="42" r="25" fill="#17120f"/><path d="M23 25 L33 9 L38 30 Z" fill="#17120f"/><path d="M57 25 L47 9 L42 30 Z" fill="#17120f"/><rect x="18" y="58" width="44" height="12" rx="6" fill="#d8aa4b"/></svg>
+      <h2>复习冒险地图</h2></div></div>
+    <div class="section-body" contenteditable="true">
+      <div class="grid">
+        <div class="mini">名词解释：概念</div><div class="mini">简答：几个要点</div><div class="mini">论述：总分总</div><div class="mini">材料：关键词套理论</div>
+      </div>
+      <p>这一关先捡最像考试会出的“概念卡”，比如<strong>中国式现代化</strong>、<strong>新发展理念</strong>、<strong>新发展格局</strong>、<strong>高质量发展</strong>、<strong>新质生产力</strong>、<strong>碳达峰碳中和</strong>、<strong>经济全球化</strong>、<strong>高质量共建“一带一路”</strong>等。</p>
+      <p>主线任务不含第4章，所以<strong>两个毫不动摇、第三次分配</strong>不放进主线背诵包；如果老师临时加关卡，再单独开隐藏副本。</p>
+    </div>
+  </section>
+
+  <section class="section" id="terms">
+    <div class="section-header"><div class="section-title">
+      <svg viewBox="0 0 80 80"><circle cx="40" cy="42" r="25" fill="#17120f"/><path d="M23 25 L33 9 L38 30 Z" fill="#17120f"/><path d="M57 25 L47 9 L42 30 Z" fill="#17120f"/><rect x="18" y="58" width="44" height="12" rx="6" fill="#d8aa4b"/><path d="M29 42 L51 42" stroke="#fff8ec" stroke-width="5" stroke-linecap="round"/></svg>
+      <h2>一、名词解释</h2></div></div>
+    <div class="section-body" contenteditable="true">
+
+      <div class="card"><h3>1. 两个结合 <span class="tag">导论</span></h3>
+        <ol><li>“两个结合”是指坚持把<strong>马克思主义基本原理同中国具体实际相结合、同中华优秀传统文化相结合</strong>。</li><li>习近平经济思想是推动“两个结合”的重大理论成果，不仅丰富发展了马克思主义政治经济学，而且汲取弘扬了中华优秀传统文化。</li></ol>
+      </div>
+
+      <div class="card"><h3>2. 世界百年未有之大变局 <span class="tag">导论 / 第7章 / 第8章</span><span class="exam">高频</span></h3>
+        <ol><li>世界百年未有之大变局加速演进，世界之变、时代之变、历史之变的特征更加明显。</li><li>其主要表现包括<strong>世界经济复苏乏力、保护主义盛行、不确定难预料因素增多、外部环境变乱交织带来的风险挑战加大</strong>，以及大国博弈、局部冲突、粮食安全、能源安全、产业链供应链安全等问题更加凸显。</li></ol>
+      </div>
+
+      <div class="card"><h3>3. 中国式现代化 <span class="tag">第1章</span><span class="exam">高频</span></h3>
+        <ol><li>中国式现代化，是<strong>中国共产党领导的社会主义现代化</strong>。</li><li>中国式现代化是党领导人民在长期探索和实践中历经千辛万苦、付出巨大代价取得的重大成果，为把我国建成社会主义现代化强国、实现中华民族伟大复兴提供了<strong>唯一正确的道路</strong>。</li></ol>
+      </div>
+
+      <div class="card"><h3>4. 中国式现代化的中国特色 <span class="tag">第1章</span><span class="exam">高频</span></h3>
+        <ol><li>中国式现代化是<strong>人口规模巨大</strong>的现代化。</li><li>是<strong>全体人民共同富裕</strong>的现代化。</li><li>是<strong>物质文明和精神文明相协调</strong>的现代化。</li><li>是<strong>人与自然和谐共生</strong>的现代化。</li><li>是<strong>走和平发展道路</strong>的现代化。</li></ol>
+      </div>
+
+      <div class="card"><h3>5. 中国式现代化的本质要求 <span class="tag">第1章</span></h3>
+        <ol><li>坚持<strong>中国共产党领导</strong>，坚持中国特色社会主义。</li><li>实现<strong>高质量发展</strong>，发展全过程人民民主，丰富人民精神世界。</li><li>实现全体人民共同富裕，促进人与自然和谐共生。</li><li>推动构建人类命运共同体，创造<strong>人类文明新形态</strong>。</li></ol>
+      </div>
+
+      <div class="card"><h3>6. 人类文明新形态 <span class="tag">第1章 / 第13章</span></h3>
+        <ol><li>人类文明新形态是中国式现代化本质要求的重要内容。</li><li>它不同于西方现代化道路，体现<strong>中国共产党领导、社会主义方向、全体人民共同富裕、人与自然和谐共生、和平发展</strong>等特征，为人类实现现代化提供了新的选择。</li></ol>
+      </div>
+
+      <div class="card"><h3>7. 现代化经济体系 <span class="tag">第1章 / 第7章</span></h3>
+        <ol><li>建成现代化经济体系，是到2035年我国发展的重要目标之一。</li><li>其方向是形成<strong>新发展格局</strong>，基本实现<strong>新型工业化、信息化、城镇化、农业现代化</strong>，为中国式现代化提供更加坚实的经济基础。</li></ol>
+      </div>
+
+      <div class="card"><h3>8. 以经济建设为中心 <span class="tag">第1章</span></h3>
+        <ol><li><strong>以经济建设为中心</strong>是兴国之要，发展仍是解决我国所有问题的关键。</li><li>只有推动经济持续健康发展，才能筑牢国家繁荣富强、人民幸福安康、社会和谐稳定的<strong>物质基础</strong>。</li></ol>
+      </div>
+
+      <div class="card"><h3>9. 党对经济工作的全面领导 <span class="tag">第2章</span></h3>
+        <ol><li><strong>中国共产党领导</strong>是中国特色社会主义最本质的特征，是中国特色社会主义制度的最大优势。</li><li>经济工作是党和国家的中心工作，加强党对经济工作的全面领导是我国经济发展的<strong>根本保证</strong>。</li></ol>
+      </div>
+
+      <div class="card"><h3>10. 集中力量办大事 <span class="tag">第2章</span></h3>
+        <ol><li>集中力量办大事的本质就是抓住<strong>主要矛盾</strong>，整合有限资源投入到最需要的领域。</li><li>我国社会主义制度能够集中力量办大事，是我们成就事业的重要法宝。</li></ol>
+      </div>
+
+      <div class="card"><h3>11. 以人民为中心的发展思想 <span class="tag">第3章</span></h3>
+        <ol><li><strong>人民对美好生活的向往，就是我们的奋斗目标</strong>。</li><li>坚持以人民为中心的发展思想，就必须坚持<strong>发展为了人民、发展依靠人民、发展成果由人民共享</strong>。</li></ol>
+      </div>
+
+      <div class="card"><h3>12. 共同富裕 <span class="tag">第3章</span></h3>
+        <ol><li><strong>共同富裕</strong>是社会主义的本质要求，也是中国式现代化的重要特征。</li><li>促进共同富裕要在<strong>高质量发展</strong>中推进，要正确处理效率和公平的关系。</li></ol>
+      </div>
+
+      <div class="card"><h3>13. 中国特色反贫困理论 <span class="tag">第3章</span></h3>
+        <ol><li>中国特色反贫困理论是在新时代脱贫攻坚实践中形成的理论成果。</li><li>其核心要义可以概括为“七个坚持”：坚持党的领导，坚持以人民为中心的发展思想，坚持发挥我国社会主义制度能够集中力量办大事的政治优势，坚持精准扶贫方略，坚持调动贫困群众积极性、主动性、创造性，坚持弘扬和衷共济、团结互助美德，坚持求真务实、较真碰硬。</li></ol>
+      </div>
+
+      <div class="card"><h3>14. 改革开放 <span class="tag">第5章</span></h3>
+        <ol><li>改革开放是中国人民和中华民族发展史上一次<strong>伟大革命</strong>。</li><li>只有改革开放才能<strong>发展中国、发展社会主义、发展马克思主义</strong>。</li><li>改革开放是当代中国大踏步赶上时代的<strong>重要法宝</strong>。</li></ol>
+      </div>
+
+      <div class="card"><h3>15. 经济体制改革 <span class="tag">第5章</span></h3>
+        <ol><li>全面深化改革是一项系统工程，<strong>经济体制改革</strong>是全面深化改革的重点。</li><li>紧紧抓住经济体制改革这个<strong>“牛鼻子”</strong>，可以引领其他领域改革不断深入发展。</li></ol>
+      </div>
+
+      <div class="card"><h3>16. 高水平对外开放 <span class="tag">第5章 / 第13章</span></h3>
+        <ol><li><strong>开放</strong>是中国式现代化的鲜明标识。</li><li>推进中国式现代化，必须统筹推进<strong>深层次改革和高水平开放</strong>，持续激发和增强社会活力。</li></ol>
+      </div>
+
+      <div class="card"><h3>17. 新发展理念 <span class="tag">第6章</span><span class="exam">高频</span></h3>
+        <ol><li>新发展理念包括<strong>创新、协调、绿色、开放、共享</strong>。</li><li>新发展理念集中反映了我们党对经济社会发展规律认识的深化，对破解发展难题、增强发展动力、厚植发展优势具有重大指导意义。</li></ol>
+      </div>
+
+      <div class="card"><h3>18. 绿色发展 <span class="tag">第6章 / 第9章</span></h3>
+        <ol><li><strong>绿色是永续发展的必要条件</strong>，也是人民对美好生活追求的重要体现。</li><li>要牢固树立和践行<strong>绿水青山就是金山银山</strong>的理念，站在人与自然和谐共生的高度谋划发展。</li></ol>
+      </div>
+
+      <div class="card"><h3>19. 碳达峰、碳中和 <span class="tag">第6章 / 第9章</span><span class="exam">可能考</span></h3>
+        <ol><li>实现<strong>碳达峰、碳中和</strong>是我国向世界作出的庄严承诺，也是一场广泛而深刻的经济社会变革。</li><li>推进碳达峰碳中和，需要加快能源结构调整、加大绿色技术创新力度、深化经济和生活方式的<strong>绿色低碳转型</strong>。</li></ol>
+      </div>
+
+      <div class="card"><h3>20. 新发展格局 <span class="tag">第7章</span><span class="exam">高频</span></h3>
+        <ol><li>构建以<strong>国内大循环为主体、国内国际双循环相互促进</strong>的新发展格局，是应对新发展阶段机遇和挑战、贯彻新发展理念的战略选择。</li><li>加快构建新发展格局是<strong>把握未来发展主动权</strong>的战略部署。</li></ol>
+      </div>
+
+      <div class="card"><h3>21. 国内大循环和国内国际双循环 <span class="tag">第7章</span></h3>
+        <ol><li>构建新发展格局要坚持<strong>国内大循环为主体</strong>。</li><li>构建新发展格局不是封闭的国内单循环，而是<strong>开放的国内国际双循环</strong>，要用好国内国际两个市场两种资源。</li></ol>
+      </div>
+
+      <div class="card"><h3>22. 高质量发展 <span class="tag">第8章</span><span class="exam">高频</span></h3>
+        <ol><li>我国经济已由<strong>高速增长阶段</strong>转向<strong>高质量发展阶段</strong>。</li><li>高质量发展是全面建设社会主义现代化国家的<strong>首要任务</strong>，是中国式现代化的<strong>必然要求</strong>，是新时代的<strong>硬道理</strong>。</li><li>推动高质量发展，要推动经济实现<strong>质的有效提升和量的合理增长</strong>。</li></ol>
+      </div>
+
+      <div class="card"><h3>23. 质量变革、效率变革、动力变革 <span class="tag">第8章</span></h3>
+        <ol><li>推动高质量发展，要推动<strong>质量变革、效率变革、动力变革</strong>。</li><li>要以效率变革、动力变革促进质量变革，加快形成可持续的高质量发展体制机制。</li></ol>
+      </div>
+
+      <div class="card"><h3>24. 新质生产力的内涵 <span class="tag">第9章</span><span class="exam">高频</span></h3>
+        <ol><li>新质生产力由<strong>技术革命性突破、生产要素创新性配置、产业深度转型升级</strong>而催生。</li><li>新质生产力赋予劳动者、劳动资料、劳动对象等构成要素新的内涵，具有<strong>高科技、高效能、高质量</strong>特征，以<strong>全要素生产率大幅提升</strong>为核心标志，特点是创新，关键在质优，本质是先进生产力。</li></ol>
+      </div>
+
+      <div class="card"><h3>25. 新质生产力的主要特征 <span class="tag">第9章</span></h3>
+        <ol><li>新质生产力是<strong>创新起主导作用</strong>的生产力。</li><li>新质生产力强调生产要素优化组合和各类产业协调发展。</li><li>新质生产力本身就是<strong>绿色生产力</strong>，也是自主创新和开放创新协同共进的生产力。</li></ol>
+      </div>
+
+      <div class="card"><h3>26. 经济全球化 <span class="tag">第13章</span></h3>
+        <ol><li>经济全球化，是指<strong>生产要素突破国家的界限在全球范围内流动和配置</strong>的过程。</li><li>具体表现为<strong>贸易自由化程度提高、金融国际化趋势增强、全球生产经营网络形成</strong>等。</li><li>经济全球化是社会生产力发展的客观要求和科技进步的必然结果，是不可逆转的时代潮流。</li></ol>
+      </div>
+
+      <div class="card"><h3>27. 全球经济治理观 <span class="tag">第13章</span></h3>
+        <ol><li>推进全球经济治理体系改革，要倡导<strong>平等、开放、合作、共享</strong>的全球经济治理观。</li><li>要推动全球经济治理体系朝着更加<strong>公正合理</strong>的方向发展。</li></ol>
+      </div>
+
+      <div class="card"><h3>28. 高质量共建“一带一路” <span class="tag">第13章</span></h3>
+        <ol><li>共建“一带一路”是构建人类命运共同体的<strong>实践平台</strong>。</li><li>共建“一带一路”秉持<strong>共商共建共享</strong>原则，本着<strong>和平合作、开放包容、互学互鉴、互利共赢</strong>的丝路精神推进合作。</li><li>共建“一带一路”为破解全球发展难题、完善全球治理体系提供了重要的<strong>国际公共产品</strong>。</li></ol>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section" id="short">
+    <div class="section-header"><div class="section-title">
+      <svg viewBox="0 0 80 80"><circle cx="40" cy="42" r="25" fill="#17120f"/><path d="M23 25 L33 9 L38 30 Z" fill="#17120f"/><path d="M57 25 L47 9 L42 30 Z" fill="#17120f"/><rect x="18" y="58" width="44" height="12" rx="6" fill="#d8aa4b"/><circle cx="31" cy="40" r="3" fill="#fff8ec"/><circle cx="49" cy="40" r="3" fill="#fff8ec"/></svg>
+      <h2>二、简答题</h2></div></div>
+    <div class="section-body" contenteditable="true">
+
+      <div class="card"><h3>1. 简述中国式现代化的五个中国特色。 <span class="tag">第1章</span><span class="exam">5点</span></h3>
+        <ol><li><strong>人口规模巨大</strong>的现代化。</li><li><strong>全体人民共同富裕</strong>的现代化。</li><li><strong>物质文明和精神文明相协调</strong>的现代化。</li><li><strong>人与自然和谐共生</strong>的现代化。</li><li><strong>走和平发展道路</strong>的现代化。</li></ol>
+      </div>
+
+      <div class="card"><h3>2. 简述中国式现代化的本质要求。 <span class="tag">第1章</span></h3>
+        <ol><li>坚持<strong>中国共产党领导</strong>，坚持中国特色社会主义。</li><li>实现<strong>高质量发展</strong>，发展全过程人民民主。</li><li>丰富人民精神世界，实现全体人民共同富裕。</li><li>促进人与自然和谐共生，推动构建人类命运共同体。</li><li>创造<strong>人类文明新形态</strong>。</li></ol>
+      </div>
+
+      <div class="card"><h3>3. 简述推进中国式现代化的重大原则。 <span class="tag">第1章</span><span class="exam">5点</span></h3>
+        <ol><li>坚持和加强<strong>党的全面领导</strong>。</li><li>坚持<strong>中国特色社会主义道路</strong>。</li><li>坚持<strong>以人民为中心的发展思想</strong>。</li><li>坚持<strong>深化改革开放</strong>。</li><li>坚持发扬<strong>斗争精神</strong>。</li></ol>
+      </div>
+
+      <div class="card"><h3>4. 简述到2035年我国发展的总体目标。 <span class="tag">第1章</span></h3>
+        <ol><li>经济实力、科技实力、综合国力大幅跃升，人均国内生产总值迈上新的大台阶。</li><li>实现高水平科技自立自强，进入创新型国家前列。</li><li>建成<strong>现代化经济体系</strong>，形成新发展格局，基本实现新型工业化、信息化、城镇化、农业现代化。</li><li>人民生活更加幸福美好，人的全面发展、全体人民共同富裕取得更为明显的实质性进展。</li><li>广泛形成绿色生产生活方式，美丽中国目标基本实现。</li></ol>
+      </div>
+
+      <div class="card"><h3>5. 简述如何把党领导经济工作的制度优势转化为治理效能。 <span class="tag">第2章</span></h3>
+        <ol><li>完善党领导经济工作的<strong>体制机制</strong>。</li><li>研究制定<strong>重大战略和发展规划</strong>。</li><li>发挥社会主义制度<strong>集中力量办大事</strong>的显著优势。</li><li>发挥<strong>中央和地方两个积极性</strong>，构建从中央到地方政令统一、运行顺畅、充满活力的工作体系。</li></ol>
+      </div>
+
+      <div class="card"><h3>6. 简述提高党领导经济工作的能力和水平的要求。 <span class="tag">第2章</span></h3>
+        <ol><li>从<strong>讲政治</strong>的高度做经济工作。</li><li>强化<strong>战略思维</strong>，善于从战略上看问题、想问题。</li><li>提高<strong>专业化能力和水平</strong>。</li><li>坚持法治思维，依法调控和治理经济。</li><li>敢为善为、善作善成，在苦干实干、久久为功中担当作为。</li></ol>
+      </div>
+
+      <div class="card"><h3>7. 简述以人民为中心的发展思想的丰富内涵。 <span class="tag">第3章</span></h3>
+        <ol><li>人民对美好生活的向往，就是我们的奋斗目标。</li><li>坚持<strong>发展为了人民</strong>。</li><li>坚持<strong>发展依靠人民</strong>。</li><li>坚持<strong>发展成果由人民共享</strong>。</li><li>把以人民为中心体现在经济社会发展各个环节。</li></ol>
+      </div>
+
+      <div class="card"><h3>8. 简述在发展中保障和改善民生的基本要求。 <span class="tag">第3章</span></h3>
+        <ol><li><strong>民生</strong>是人民幸福之基、社会和谐之本。</li><li>增进民生福祉是发展的根本目的。</li><li>紧紧抓住人民最关心最直接最现实的利益问题。</li><li>着力解决群众的<strong>操心事、烦心事、揪心事</strong>。</li><li>既要<strong>尽力而为</strong>，又要<strong>量力而行</strong>。</li></ol>
+      </div>
+
+      <div class="card"><h3>9. 促进共同富裕要把握好哪些原则？ <span class="tag">第3章</span><span class="exam">4点</span></h3>
+        <ol><li>鼓励<strong>勤劳创新致富</strong>。</li><li>坚持<strong>基本经济制度</strong>。</li><li><strong>尽力而为、量力而行</strong>。</li><li>坚持<strong>循序渐进</strong>。</li></ol>
+      </div>
+
+      <div class="card"><h3>10. 推动共同富裕取得实质性进展有哪些举措？ <span class="tag">第3章</span><span class="exam">6点</span></h3>
+        <ol><li>提高发展的<strong>平衡性、协调性、包容性</strong>。</li><li>着力扩大<strong>中等收入群体规模</strong>。</li><li>促进<strong>基本公共服务均等化</strong>。</li><li>加强对高收入的规范和调节。</li><li>促进人民精神生活共同富裕。</li><li>促进农民农村共同富裕。</li></ol>
+      </div>
+
+      <div class="card"><h3>11. 简述构建更高水平开放型经济新体制的要求。 <span class="tag">第5章</span><span class="exam">5点</span></h3>
+        <ol><li>稳步扩大<strong>制度型开放</strong>。</li><li>深化<strong>外贸体制改革</strong>。</li><li>深化<strong>外商投资和对外投资管理体制改革</strong>。</li><li>优化<strong>区域开放布局</strong>。</li><li>完善推进高质量共建<strong>“一带一路”</strong>机制。</li></ol>
+      </div>
+
+      <div class="card"><h3>12. 简述新发展理念的科学内涵。 <span class="tag">第6章</span><span class="exam">5点</span></h3>
+        <ol><li><strong>创新发展</strong>注重的是解决发展动力问题。</li><li><strong>协调发展</strong>注重的是解决发展不平衡问题。</li><li><strong>绿色发展</strong>注重的是解决人与自然和谐问题。</li><li><strong>开放发展</strong>注重的是解决发展内外联动问题。</li><li><strong>共享发展</strong>注重的是解决社会公平正义问题。</li></ol>
+      </div>
+
+      <div class="card"><h3>13. 简述如何把新发展理念贯彻到经济社会发展全过程各领域。 <span class="tag">第6章</span><span class="exam">3点</span></h3>
+        <ol><li>从<strong>根本宗旨</strong>把握新发展理念。</li><li>从<strong>问题导向</strong>把握新发展理念。</li><li>从<strong>忧患意识</strong>把握新发展理念。</li><li>一以贯之践行新发展理念，不能停留在口头上。</li><li>通过改革和法治推动贯彻落实新发展理念。</li></ol>
+      </div>
+
+      <div class="card"><h3>14. 简述构建新发展格局的重要着力点。 <span class="tag">第7章</span></h3>
+        <ol><li>实现经济循环的<strong>畅通无阻</strong>。</li><li>统筹<strong>扩大内需和深化供给侧结构性改革</strong>。</li><li>破解国内大循环中<strong>生产、分配、流通、消费</strong>等各环节的堵点问题。</li><li>着力打破<strong>地方小循环</strong>，畅通国内大循环。</li><li>形成<strong>需求牵引供给、供给创造需求</strong>的更高水平动态平衡。</li></ol>
+      </div>
+
+      <div class="card"><h3>15. 简述高质量发展的“四个必须”。 <span class="tag">第8章</span><span class="exam">4点</span></h3>
+        <ol><li>必须<strong>完整、准确、全面贯彻新发展理念</strong>。</li><li>必须更好统筹<strong>质的有效提升和量的合理增长</strong>。</li><li>必须坚定不移<strong>深化改革开放、深入转变发展方式</strong>。</li><li>必须以满足人民日益增长的<strong>美好生活需要</strong>为出发点和落脚点。</li></ol>
+      </div>
+
+      <div class="card"><h3>16. 简述如何统筹扩大内需和深化供给侧结构性改革。 <span class="tag">第8章</span></h3>
+        <ol><li>扩大内需和深化供给侧结构性改革要<strong>统筹推进</strong>。</li><li>实现<strong>供给和需求良性互动</strong>。</li><li>持续推进供需动态平衡向更高水平跃升。</li><li>形成<strong>需求牵引供给、供给创造需求</strong>的更高水平动态平衡。</li><li>不断提高经济发展的质量和效益。</li></ol>
+      </div>
+
+      <div class="card"><h3>17. 简述新质生产力的内涵、特征和核心标志。 <span class="tag">第9章</span><span class="exam">高频</span></h3>
+        <ol><li>由<strong>技术革命性突破、生产要素创新性配置、产业深度转型升级</strong>而催生。</li><li>具有<strong>高科技、高效能、高质量</strong>特征。</li><li>以<strong>全要素生产率大幅提升</strong>为核心标志。</li><li>特点是创新，关键在质优，本质是<strong>先进生产力</strong>。</li></ol>
+      </div>
+
+      <div class="card"><h3>18. 简述健全因地制宜发展新质生产力体制机制的主要任务。 <span class="tag">第9章</span><span class="exam">5点</span></h3>
+        <ol><li>健全建设<strong>现代化产业体系</strong>体制机制。</li><li>健全推动<strong>高水平科技自立自强</strong>体制机制。</li><li>健全促进各类先进生产要素向发展新质生产力集聚体制机制。</li><li>健全促进<strong>实体经济和数字经济深度融合</strong>制度。</li><li>健全<strong>绿色低碳发展机制</strong>。</li></ol>
+      </div>
+
+      <div class="card"><h3>19. 简述如何引导经济全球化朝着正确方向发展。 <span class="tag">第13章</span></h3>
+        <ol><li>推动经济全球化朝着<strong>开放、包容、普惠、平衡、共赢</strong>的方向发展。</li><li>持续完善<strong>全球经济治理体系</strong>。</li><li>构建公正、合理、透明的国际经贸规则体系。</li><li>倡导<strong>平等、开放、合作、共享</strong>的全球经济治理观。</li><li>坚持真正的多边主义，推动全球经济治理体系朝着更加公正合理的方向发展。</li></ol>
+      </div>
+
+      <div class="card"><h3>20. 简述高质量共建“一带一路”的意义。 <span class="tag">第13章</span></h3>
+        <ol><li>是构建人类命运共同体的<strong>实践平台</strong>。</li><li>是深受欢迎的<strong>国际公共产品</strong>。</li><li>为参与国家和地区的经济发展注入新的动力。</li><li>推动多边合作与全球公共产品供给，增强全球经济治理的公平性和有效性。</li><li>为破解全球发展难题、完善全球治理体系提供重要贡献。</li></ol>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section" id="essay">
+    <div class="section-header"><div class="section-title">
+      <svg viewBox="0 0 80 80"><circle cx="40" cy="42" r="25" fill="#17120f"/><path d="M23 25 L33 9 L38 30 Z" fill="#17120f"/><path d="M57 25 L47 9 L42 30 Z" fill="#17120f"/><rect x="18" y="58" width="44" height="12" rx="6" fill="#d8aa4b"/><path d="M30 42 Q40 50 50 42" stroke="#fff8ec" stroke-width="5" fill="none" stroke-linecap="round"/></svg>
+      <h2>三、论述题</h2></div></div>
+    <div class="section-body" contenteditable="true">
+      <div class="card"><h3>1. 论述如何以经济建设为中心扎实推进中国式现代化。</h3>
+        <ol><li>中国式现代化是<strong>强国建设、民族复兴</strong>的唯一正确道路，是中国共产党领导的社会主义现代化。</li><li>经济是社会发展的基础，没有经济的现代化，强国建设、民族复兴伟业就没有坚实的<strong>物质技术基础</strong>。</li><li>社会主义的根本任务是<strong>解放和发展社会生产力</strong>，发展是解决我国一切问题的基础和关键。</li><li>新征程上，要坚持以经济建设为中心不动摇，构建现代化经济体系，推动经济持续健康发展。</li><li>要完整准确全面贯彻新发展理念，加快构建新发展格局，扎实推进高质量发展。</li></ol>
+      </div>
+      <div class="card"><h3>2. 论述如何推动高质量发展。</h3>
+        <ol><li>高质量发展是全面建设社会主义现代化国家的<strong>首要任务</strong>，是中国式现代化的必然要求，是新时代的硬道理。</li><li>推动高质量发展，必须完整、准确、全面贯彻新发展理念。</li><li>必须更好统筹<strong>质的有效提升和量的合理增长</strong>。</li><li>必须坚定不移深化改革开放、深入转变发展方式，推动质量变革、效率变革、动力变革。</li><li>必须以满足人民日益增长的美好生活需要为出发点和落脚点。</li><li>必须统筹扩大内需和深化供给侧结构性改革，实现供给和需求良性互动。</li></ol>
+      </div>
+      <div class="card"><h3>3. 论述如何加快发展新质生产力。</h3>
+        <ol><li>生产力是人类社会发展的<strong>根本动力</strong>，高质量发展需要新的生产力理论来指导。</li><li>新质生产力是推动高质量发展的<strong>内在要求和重要着力点</strong>。</li><li>新质生产力由技术革命性突破、生产要素创新性配置、产业深度转型升级而催生，具有高科技、高效能、高质量特征。</li><li>发展新质生产力，必须继续做好<strong>创新</strong>这篇大文章，科技创新特别是原创性、颠覆性科技创新是核心要素。</li><li>要健全因地制宜发展新质生产力体制机制，健全现代化产业体系、科技自立自强、先进生产要素集聚、实体经济和数字经济融合、绿色低碳发展等机制。</li></ol>
+      </div>
+      <div class="card"><h3>4. 论述如何倡导普惠包容的经济全球化。</h3>
+        <ol><li>经济全球化是社会生产力发展的客观要求和科技进步的必然结果，是人类社会发展的历史大势。</li><li>要辩证看待经济全球化，关键是引导经济全球化朝着正确方向发展。</li><li>要推动经济全球化朝着<strong>开放、包容、普惠、平衡、共赢</strong>的方向发展。</li><li>要倡导<strong>平等、开放、合作、共享</strong>的全球经济治理观，坚持真正的多边主义。</li><li>要高质量共建“一带一路”，为破解全球发展难题、完善全球治理体系提供重要国际公共产品。</li></ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="material">
+    <div class="section-header"><div class="section-title">
+      <svg viewBox="0 0 80 80"><circle cx="40" cy="42" r="25" fill="#17120f"/><path d="M23 25 L33 9 L38 30 Z" fill="#17120f"/><path d="M57 25 L47 9 L42 30 Z" fill="#17120f"/><rect x="18" y="58" width="44" height="12" rx="6" fill="#d8aa4b"/><path d="M28 38 L52 38 M28 47 L46 47" stroke="#fff8ec" stroke-width="4" stroke-linecap="round"/></svg>
+      <h2>四、材料题</h2></div></div>
+    <div class="section-body" contenteditable="true">
+      <div class="card"><h3>1. 材料出现“外部环境复杂、逆全球化、大国博弈、产业链安全”</h3>
+        <ol><li>先判断：材料对应<strong>世界百年未有之大变局</strong>和统筹发展安全。</li><li>可答：世界百年未有之大变局加速演进，不稳定性不确定性明显增加。</li><li>落点：要增强忧患意识，坚持底线思维，构建新发展格局，增强国内大循环内生动力和可靠性，提高国际循环质量和水平。</li></ol>
+      </div>
+      <div class="card"><h3>2. 材料出现“脱贫攻坚、民生、就业、公共服务、共富工坊”</h3>
+        <ol><li>先判断：材料对应<strong>以人民为中心的发展思想</strong>和<strong>共同富裕</strong>。</li><li>可答：人民对美好生活的向往，就是我们的奋斗目标。</li><li>落点：发展为了人民、发展依靠人民、发展成果由人民共享；在发展中保障和改善民生；推动共同富裕取得更为明显的实质性进展。</li></ol>
+      </div>
+      <div class="card"><h3>3. 材料出现“人工智能、机器人、新能源汽车、未来产业、数据要素”</h3>
+        <ol><li>先判断：材料对应<strong>新质生产力</strong>。</li><li>可答：新质生产力由技术革命性突破、生产要素创新性配置、产业深度转型升级而催生。</li><li>落点：科技创新是核心要素；发展现代化产业体系；促进实体经济和数字经济深度融合；推动高质量发展。</li></ol>
+      </div>
+      <div class="card"><h3>4. 材料出现“绿色低碳、公园城市、碳达峰碳中和”</h3>
+        <ol><li>先判断：材料对应<strong>绿色发展</strong>和<strong>碳达峰碳中和</strong>。</li><li>可答：绿色是永续发展的必要条件，要牢固树立和践行绿水青山就是金山银山理念。</li><li>落点：积极稳妥推进碳达峰碳中和，加快能源结构调整，推动经济社会发展绿色化、低碳化。</li></ol>
+      </div>
+      <div class="card"><h3>5. 材料出现“港口、物流、统一大市场、消费升级、扩大内需”</h3>
+        <ol><li>先判断：材料对应<strong>构建新发展格局</strong>。</li><li>可答：构建以国内大循环为主体、国内国际双循环相互促进的新发展格局。</li><li>落点：畅通生产、分配、流通、消费各环节；统筹扩大内需和深化供给侧结构性改革；形成需求牵引供给、供给创造需求的动态平衡。</li></ol>
+      </div>
+      <div class="card"><h3>6. 材料出现“自由贸易试验区、制度型开放、一带一路、全球南方”</h3>
+        <ol><li>先判断：材料对应<strong>高水平对外开放</strong>和<strong>普惠包容的经济全球化</strong>。</li><li>可答：开放是中国式现代化的鲜明标识，中国开放的大门只会越开越大。</li><li>落点：推动经济全球化朝着开放、包容、普惠、平衡、共赢方向发展；高质量共建“一带一路”；倡导平等、开放、合作、共享的全球经济治理观。</li></ol>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section" id="bonus">
+    <div class="section-header"><div class="section-title">
+      <svg viewBox="0 0 80 80"><circle cx="40" cy="42" r="25" fill="#17120f"/><path d="M23 25 L33 9 L38 30 Z" fill="#17120f"/><path d="M57 25 L47 9 L42 30 Z" fill="#17120f"/><rect x="18" y="58" width="44" height="12" rx="6" fill="#d8aa4b"/><path d="M29 40 L40 30 L51 40 M40 30 L40 54" stroke="#fff8ec" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <h2>五会热点补给站</h2></div></div>
+    <div class="section-body" contenteditable="true">
+      <p>这一板块是“隐藏补给包”，不按题型排，而是把<strong>三中全会、四中全会、热点词条、要点补充</strong>放在一起。材料题看到“改革、十五五、全过程人民民主、供给侧结构性改革、国家安全、百年变局”等关键词，就来这里拿弹药。</p>
+
+      <div class="card"><h3>一、二十届三中全会：进一步全面深化改革、推进中国式现代化</h3>
+        <ol>
+          <li><strong>会议研究的问题：</strong>进一步全面深化改革、推进中国式现代化。当前和今后一个时期，是以中国式现代化全面推进强国建设、民族复兴伟业的<strong>关键时期</strong>。</li>
+          <li><strong>纲领性文件：</strong>审议通过《中共中央关于进一步全面深化改革、推进中国式现代化的决定》，是新时代新征程上推动全面深化改革向广度和深度进军的<strong>总动员、总部署</strong>，是指导新征程上进一步全面深化改革的<strong>纲领性文件</strong>。</li>
+          <li><strong>总目标：</strong>继续完善和发展中国特色社会主义制度，推进国家治理体系和治理能力现代化。到二〇三五年，全面建成<strong>高水平社会主义市场经济体制</strong>，中国特色社会主义制度更加完善，基本实现国家治理体系和治理能力现代化，基本实现社会主义现代化。</li>
+          <li><strong>未来五年改革任务：</strong>到二〇二九年中华人民共和国成立八十周年时，完成本决定提出的改革任务。</li>
+          <li><strong>六个坚持原则：</strong>坚持党的全面领导，坚持以人民为中心，坚持守正创新，坚持以制度建设为主线，坚持全面依法治国，坚持系统观念。</li>
+          <li><strong>七个聚焦：</strong>聚焦构建高水平社会主义市场经济体制；聚焦发展全过程人民民主；聚焦建设社会主义文化强国；聚焦提高人民生活品质；聚焦建设美丽中国；聚焦建设更高水平平安中国；聚焦提高党的领导水平和长期执政能力。</li>
+        </ol>
+      </div>
+
+      <div class="card"><h3>二、进一步全面深化改革的重大举措：标题全覆盖</h3>
+        <ol>
+          <li><strong>构建高水平社会主义市场经济体制：</strong>毫不动摇巩固和发展公有制经济，毫不动摇鼓励、支持、引导非公有制经济发展；构建全国统一大市场，完善市场经济基础制度。</li>
+          <li><strong>健全推动经济高质量发展体制机制：</strong>健全因地制宜发展新质生产力体制机制，健全促进实体经济和数字经济深度融合制度，完善发展服务业体制机制，健全现代化基础设施建设体制机制，健全提升产业链供应链韧性和安全水平制度。</li>
+          <li><strong>构建支持全面创新体制机制：</strong>深化教育综合改革，深化科技体制改革，深化人才发展体制机制改革。教育、科技、人才是中国式现代化的<strong>基础性、战略性支撑</strong>。</li>
+          <li><strong>健全宏观经济治理体系：</strong>完善国家战略规划体系和政策统筹协调机制，深化财税体制改革，深化金融体制改革，完善实施区域协调发展战略机制。</li>
+          <li><strong>完善城乡融合发展体制机制：</strong>健全推进新型城镇化体制机制，巩固和完善农村基本经营制度，完善强农惠农富农支持制度，深化土地制度改革。</li>
+          <li><strong>完善高水平对外开放体制机制：</strong>稳步扩大制度型开放，深化外贸体制改革，深化外商投资和对外投资管理体制改革，优化区域开放布局，完善推进高质量共建“一带一路”机制。</li>
+          <li><strong>健全全过程人民民主制度体系：</strong>加强人民当家作主制度建设，健全协商民主机制，健全基层民主制度，完善大统战工作格局。</li>
+          <li><strong>完善中国特色社会主义法治体系：</strong>深化立法领域改革，深入推进依法行政，健全公正执法司法体制机制，完善推进法治社会建设机制，加强涉外法治建设。</li>
+          <li><strong>深化文化体制机制改革：</strong>完善意识形态工作责任制，优化文化服务和文化产品供给机制，健全网络综合治理体系，构建更有效力的国际传播体系。</li>
+          <li><strong>健全保障和改善民生制度体系：</strong>完善收入分配制度，完善就业优先政策，健全社会保障体系，深化医药卫生体制改革，健全人口发展支持和服务体系。</li>
+          <li><strong>深化生态文明体制改革：</strong>完善生态文明基础体制，健全生态环境治理体系，健全绿色低碳发展机制。</li>
+          <li><strong>推进国家安全体系和能力现代化：</strong>健全国家安全体系，完善公共安全治理机制，健全社会治理体系，完善涉外国家安全机制。</li>
+          <li><strong>持续深化国防和军队改革：</strong>完善人民军队领导管理体制机制，深化联合作战体系改革，深化跨军地改革。</li>
+          <li><strong>提高党对进一步全面深化改革、推进中国式现代化的领导水平：</strong>党的领导是进一步全面深化改革、推进中国式现代化的<strong>根本保证</strong>，要以钉钉子精神抓好改革落实。</li>
+        </ol>
+      </div>
+
+      <div class="card"><h3>三、经济专题：新发展格局、高质量发展、供给侧结构性改革</h3>
+        <ol>
+          <li><strong>新发展格局的重大意义：</strong>构建以国内大循环为主体、国内国际双循环相互促进的新发展格局，是根据我国发展阶段、环境、条件变化，特别是基于我国比较优势变化作出的重大决策，是新发展阶段要着力推动完成的重大历史任务，也是贯彻新发展理念的重大举措。</li>
+          <li><strong>新发展格局的本质特征：</strong>实现高水平的自立自强。构建新发展格局不是被迫之举和权宜之计，而是把握发展主动权的先手棋。</li>
+          <li><strong>扩大内需战略基点：</strong>我国有14亿多人口所形成的超大规模内需市场、不断扩大的中等收入群体、全球最完整和规模最大的工业体系、强大的生产能力和完善的配套能力。</li>
+          <li><strong>全国统一大市场：</strong>要持续推动国内市场高效畅通和规模拓展，进一步降低市场交易成本，促进科技创新和产业升级，培育参与国际竞争合作新优势，营造稳定公平透明可预期的营商环境。</li>
+          <li><strong>高质量发展：</strong>转向高质量发展，是从“有没有”转向“好不好”；是能够很好满足人民日益增长的美好生活需要的发展；是体现新发展理念的发展。</li>
+          <li><strong>高质量发展的地位：</strong>高质量发展是全面建设社会主义现代化国家的首要任务，为全面建设社会主义现代化国家提供更为坚实的物质基础，是全面建设社会主义现代化国家的基本路径，是满足人民美好生活需要的根本支撑，也是推动现代化建设行稳致远的重要保障。</li>
+          <li><strong>以供给侧结构性改革为主线：</strong>把实施扩大内需战略同深化供给侧结构性改革有机结合起来，增强国内大循环内生动力和可靠性，提升国际循环质量和水平，加快建设现代化经济体系，提高全要素生产率，提升产业链供应链韧性和安全水平，推进城乡融合和区域协调发展。</li>
+          <li><strong>供给侧结构性改革的内涵和目的：</strong>使我国供给能力更好满足广大人民日益增长的美好生活需要，从而实现社会主义生产目的；增强供给侧结构对需求变化的适应性、灵活性，不断让新的需求催生新的供给，让新的供给创造新的需求。</li>
+          <li><strong>深化供给侧结构性改革的八字方针：</strong>巩固、增强、提升、畅通。巩固“三去一降一补”成果；增强微观主体活力；提升产业链水平；畅通国民经济循环。</li>
+          <li><strong>新质生产力：</strong>发展新质生产力是推动高质量发展的内在要求和重要着力点，本质是先进生产力，核心是创新，关键在质优，以全要素生产率大幅提升为核心标志。</li>
+        </ol>
+      </div>
+
+      <div class="card"><h3>四、政治专题：以人民为中心、全过程人民民主、法治中国</h3>
+        <ol>
+          <li><strong>坚持以人民为中心：</strong>人民是历史的创造者，是真正的英雄；打江山、守江山，守的是人民的心；人民立场是中国共产党的根本政治立场。</li>
+          <li><strong>如何坚持以人民为中心：</strong>人民对美好生活的向往就是党的奋斗目标；依靠人民创造历史伟业；人民是党的工作的最高裁决者和最终评判者；坚持和贯彻党的群众路线；把为人民造福的事情真正办好办实；推动全体人民共同富裕取得更为明显的实质性进展。</li>
+          <li><strong>全过程人民民主：</strong>全过程人民民主是过程民主和成果民主的统一，是程序民主和实质民主的统一，是直接民主和间接民主的统一，是人民民主和国家意志的统一。</li>
+          <li><strong>全过程人民民主的特征：</strong>全过程人民民主是<strong>全链条、全方位、全覆盖</strong>的民主，是最广泛、最真实、最管用的民主。</li>
+          <li><strong>全过程人民民主的目标任务：</strong>到二〇三五年，基本实现国家治理体系和治理能力现代化，全过程人民民主制度更加健全，基本建成法治国家、法治政府、法治社会；未来五年，全过程人民民主制度化、规范化、程序化水平进一步提高，中国特色社会主义法治体系更加完善。</li>
+          <li><strong>人民当家作主：</strong>人民当家作主是社会主义民主政治的本质和核心。国家一切权力属于人民，国家制定实施的法律法规和方针政策必须体现人民意志、尊重人民意愿、得到人民拥护。</li>
+          <li><strong>党的领导、人民当家作主、依法治国有机统一：</strong>党的领导是人民当家作主和依法治国的根本保证；人民当家作主是社会主义民主政治的本质特征；依法治国是党领导人民治理国家的基本方式。</li>
+          <li><strong>新时代法治建设十六字方针：</strong>科学立法、严格执法、公正司法、全民守法。</li>
+          <li><strong>党和法的关系：</strong>“党大还是法大”是政治陷阱、伪命题；具体到每个党政组织、每个领导干部，都必须服从和遵守宪法法律。“权大还是法大”是个真命题，法大于权。</li>
+        </ol>
+      </div>
+
+      <div class="card"><h3>五、社会专题：共同富裕与民生</h3>
+        <ol>
+          <li><strong>共同富裕：</strong>我们说的共同富裕，是全体人民的共同富裕，是人民群众物质生活和精神生活都富裕，不是少数人的富裕，也不是整齐划一的平均主义。</li>
+          <li><strong>扎实推进共同富裕的总思路：</strong>坚持以人民为中心的发展思想，在高质量发展中促进共同富裕，正确处理效率和公平的关系，构建初次分配、再分配、第三次分配协调配套的基础性制度安排。</li>
+          <li><strong>共同富裕的基本原则：</strong>鼓励勤劳创新致富，坚持基本经济制度，尽力而为量力而行，坚持循序渐进。</li>
+          <li><strong>共同富裕的重大举措：</strong>提高发展的平衡性、协调性、包容性；着力扩大中等收入群体规模；促进基本公共服务均等化；加强对高收入的规范和调节；促进人民精神生活共同富裕；促进农民农村共同富裕。</li>
+          <li><strong>在发展中保障和改善民生：</strong>发展最终要落到人民生活品质不断提高上，材料题看到就业、社保、医疗、教育、养老、托幼、住房等内容，就往“以人民为中心”和“保障改善民生”上靠。</li>
+        </ol>
+      </div>
+
+      <div class="card"><h3>六、文化专题：文化自信、意识形态、中华民族现代文明</h3>
+        <ol>
+          <li><strong>文化自信：</strong>文化自信是更基础、更广泛、更深厚的自信，是一个国家、一个民族发展中最基本、最深沉、最持久的力量。</li>
+          <li><strong>文化自信的基础：</strong>中华优秀传统文化是深厚基础；革命文化和社会主义先进文化是坚强基石；中国特色社会主义伟大实践是现实基础。</li>
+          <li><strong>马克思主义在意识形态领域指导地位的根本制度：</strong>马克思主义是我们立党立国、兴党兴国的根本指导思想。坚持这一制度，是坚持和加强党对宣传思想文化工作全面领导的本质要求，是发展社会主义先进文化的有力保障。</li>
+          <li><strong>牢牢掌握意识形态工作领导权：</strong>旗帜鲜明坚持党管宣传、党管意识形态、党管媒体；用习近平新时代中国特色社会主义思想武装全党；推动传播手段建设和创新；加强意识形态人才队伍建设；提升党、国家和民族的凝聚力向心力。</li>
+          <li><strong>发展社会主义先进文化：</strong>中国特色社会主义植根于中华文化沃土、反映中国人民意愿、适应中国和时代发展进步要求，代表了中国先进文化的前进方向。</li>
+          <li><strong>建设中华民族现代文明：</strong>在新的历史起点上继续推动文化繁荣、建设文化强国、建设中华民族现代文明，要坚持坚定文化自信、秉持开放包容、坚持守正创新。</li>
+        </ol>
+      </div>
+
+      <div class="card"><h3>七、生态文明专题：美丽中国、绿水青山、双碳</h3>
+        <ol>
+          <li><strong>生态环境保护和经济发展的关系：</strong>二者是辩证统一、相辅相成的关系。发展经济不能对资源和生态环境竭泽而渔，生态环境保护也不是舍弃经济发展而缘木求鱼，而是要坚持在发展中保护、在保护中发展。</li>
+          <li><strong>如何建设美丽中国：</strong>加快形成绿色生产方式和生活方式；坚持山水林田湖草沙一体化保护和系统治理；用最严格制度最严密法治保护生态环境。</li>
+          <li><strong>绿水青山就是金山银山：</strong>这一理念阐明了经济发展与生态环境保护之间的关系，要在高质量发展中保护、在高水平保护中发展，实现发展和保护协同共生。</li>
+          <li><strong>碳达峰碳中和：</strong>实现碳达峰碳中和是一场广泛而深刻的经济社会系统性变革。必须坚持全国统筹、节约优先、双轮驱动、内外畅通、防范风险的原则，增加碳吸收、减少碳使用、加强碳转换、控制碳排放。</li>
+        </ol>
+      </div>
+
+      <div class="card"><h3>八、人类命运共同体专题：百年未有之大变局要写细</h3>
+        <ol>
+          <li><strong>当今世界正经历百年未有之大变局：</strong>一方面，世界多极化、经济全球化、社会信息化、文化多样化深入发展，和平、发展、合作、共赢的历史潮流不可阻挡；另一方面，世界面临的不稳定性不确定性突出，全球性问题加剧，人类处在危机交织叠加、风险日益增多的时代。</li>
+          <li><strong>国际力量对比深刻变化：</strong>一大批新兴市场国家和发展中国家走上发展快车道，正在加速走向现代化，多个发展中心在世界各地区逐渐形成，发展中国家在国际事务中的代表性和发言权不断扩大。</li>
+          <li><strong>新一轮科技革命和产业变革深入发展：</strong>科学技术深刻影响各国前途命运，深刻改变人类社会生产生活方式和思维方式，数字经济、人工智能、生命科学、新能源等成为国际竞争重要领域。</li>
+          <li><strong>国际体系和国际秩序深度调整：</strong>西方发达国家主导的国际政治经济秩序越来越难以为继，推动全球治理体系朝着更加公正合理方向发展的呼声越来越高，国际关系民主化不可阻挡。</li>
+          <li><strong>世界进入新的动荡变革期：</strong>世界经济增长放缓，“西方之乱”凸显资本主义制度缺陷，地区冲突、能源安全、粮食安全、供应链安全等问题交织叠加。</li>
+          <li><strong>科学社会主义影响重新增大：</strong>中国式现代化和中国特色社会主义伟大实践拓展了发展中国家走向现代化的路径选择，使科学社会主义在二十一世纪焕发新的生机活力。</li>
+          <li><strong>全面推进中国特色大国外交：</strong>坚持走和平发展道路，推动构建新型国际关系，坚决维护国家主权、安全、发展利益，坚持外交为民。</li>
+          <li><strong>人类命运共同体的基本内涵：</strong>坚持对话协商，建设持久和平的世界；坚持共建共享，建设普遍安全的世界；坚持合作共赢，建设共同繁荣的世界；坚持交流互鉴，建设开放包容的世界；坚持绿色低碳，建设清洁美丽的世界。</li>
+          <li><strong>全人类共同价值：</strong>和平、发展、公平、正义、民主、自由，是全人类的共同价值。它不同于西方“普世价值”，强调不同社会制度、不同意识形态、不同历史文化、不同发展水平的国家利益共生、权利共享、责任共担。</li>
+        </ol>
+      </div>
+
+      <div class="card"><h3>九、国家安全专题：统筹发展和安全</h3>
+        <ol>
+          <li><strong>统筹发展和安全：</strong>是党和国家的一项基础性工作，是我们党治国理政的一个重大原则。发展和安全是一体之两翼、驱动之双轮。</li>
+          <li><strong>发展和安全是两件大事：</strong>发展解决的是动力问题，是推动国家和民族赓续绵延的根本支撑；安全解决的是保障问题，是确保国家和民族行稳致远的坚强柱石。</li>
+          <li><strong>增强维护国家安全能力：</strong>要从实现中华民族伟大复兴的战略高度，全面分析我国国家安全能力需求；加强重点领域安全能力和海外安全保障能力建设；全面加强国家安全教育，筑牢国家安全人民防线。</li>
+          <li><strong>风险防控：</strong>不让小风险演化为大风险，不让个别风险演化为综合风险，不让局部风险演化为系统性风险，不让经济风险演化为社会政治风险，不让国际风险演化为国内风险。</li>
+          <li><strong>风险防控机制：</strong>建立健全风险研判机制、决策风险评估机制、风险防控协同机制和风险防控责任机制，既要有防范风险的先手，也要有应对和化解风险挑战的高招。</li>
+        </ol>
+      </div>
+
+      <div class="card"><h3>十、材料题万能连接句：看到热点材料就这样接</h3>
+        <ol>
+          <li>材料体现了我国在推进中国式现代化进程中，必须坚持<strong>党的全面领导</strong>，把制度优势转化为治理效能。</li>
+          <li>材料体现了完整准确全面贯彻<strong>新发展理念</strong>，以高质量发展推进中国式现代化。</li>
+          <li>材料体现了面对世界百年未有之大变局，要坚持<strong>统筹发展和安全</strong>，增强忧患意识，坚持底线思维。</li>
+          <li>材料体现了改革开放只有进行时、没有完成时，要以进一步全面深化改革激发发展动力。</li>
+          <li>材料体现了发展为了人民、发展依靠人民、发展成果由人民共享，最终落脚到人的全面发展和全体人民共同富裕。</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="corecheck">
+    <div class="section-header"><div class="section-title">
+      <svg viewBox="0 0 80 80"><circle cx="40" cy="42" r="25" fill="#17120f"/><path d="M23 25 L33 9 L38 30 Z" fill="#17120f"/><path d="M57 25 L47 9 L42 30 Z" fill="#17120f"/><rect x="18" y="58" width="44" height="12" rx="6" fill="#d8aa4b"/><path d="M26 42 L36 52 L56 28" stroke="#fff8ec" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <h2>主线课件补漏包</h2></div></div>
+    <div class="section-body" contenteditable="true">
+      <p>小黑复盘了一遍导论、1、2、3、5、6、7、8、9、13章，发现有些内容不是独立题型里的“高频主角”，但很适合作为<strong>简答题补充、论述题展开、材料题拔高句</strong>。这些放在最后，考前扫一遍，能多拿一点是一点。</p>
+
+      <div class="card"><h3>一、导论补漏：习近平经济思想这章虽然不太像名词解释，但适合论述题开头</h3>
+        <ol>
+          <li><strong>导论六条主线：</strong>习近平经济思想是习近平新时代中国特色社会主义思想的重要组成部分；是中国共产党不懈探索社会主义经济发展道路形成的宝贵思想结晶；为丰富发展马克思主义政治经济学作出重要原创性贡献；是推动我国经济高质量发展的科学指南；具有鲜明特征；学好用好习近平经济思想意义重大。</li>
+          <li><strong>三个新高度：</strong>这一重要思想的形成，标志着中国共产党对经济规律特别是社会主义经济建设规律的认识把握达到了新的高度，标志着马克思主义政治经济学中国化时代化达到了新的高度，标志着我国在构建中国经济学自主知识体系上达到了新的高度。</li>
+          <li><strong>鲜明特征：</strong>科学性、人民性、时代性、实践性、开放性。答题时可以用作总括句：习近平经济思想既来源于实践，又指导实践；既立足中国，又面向世界。</li>
+          <li><strong>两个结合：</strong>习近平经济思想是推动“两个结合”的重大理论成果，既丰富发展了马克思主义政治经济学，也汲取弘扬了中华优秀传统文化。</li>
+          <li><strong>可背开头：</strong>习近平经济思想科学回答了新时代经济发展的重大课题，集中体现了马克思主义政治经济学的立场、观点、方法，揭示了社会主义经济的本质特征和内在规律。</li>
+        </ol>
+      </div>
+
+      <div class="card"><h3>二、第1章补漏：新发展阶段、重大关系和“以经济建设为中心”的依据</h3>
+        <ol>
+          <li><strong>第1章学习要点：</strong>中国式现代化的中国特色、本质要求和重大原则；新发展阶段的历史定位；坚持以经济建设为中心的逻辑和依据。</li>
+          <li><strong>新发展阶段：</strong>全面建成小康社会、实现第一个百年奋斗目标之后，开启全面建设社会主义现代化国家新征程、向第二个百年奋斗目标进军，标志着我国进入新发展阶段。</li>
+          <li><strong>新发展阶段的历史定位：</strong>新发展阶段是社会主义初级阶段中的一个阶段，是经过几十年积累、站到了新的起点上的一个阶段，是全面建设社会主义现代化国家、向第二个百年奋斗目标进军的阶段。</li>
+          <li><strong>推进中国式现代化需要处理好的重大关系：</strong>顶层设计与实践探索的关系，战略与策略的关系，守正与创新的关系，效率与公平的关系，活力与秩序的关系，自立自强与对外开放的关系。</li>
+          <li><strong>坚持以经济建设为中心的依据：</strong>经济是社会发展的基础；社会主义的根本任务是解放和发展社会生产力；发展是解决我国一切问题的基础和关键；我国仍处于并将长期处于社会主义初级阶段的基本国情没有变。</li>
+        </ol>
+      </div>
+
+      <div class="card"><h3>三、第2章补漏：党领导经济工作不是一句话，要会展开</h3>
+        <ol>
+          <li><strong>第2章三条主线：</strong>加强党对经济工作的全面领导；把制度优势转化为治理效能；提高党领导经济工作的能力和水平。</li>
+          <li><strong>为什么必须加强党对经济工作的全面领导：</strong>经济工作是党和国家的中心工作，做好经济工作是党治国理政的重大任务；党中央必须对经济工作负总责、实施全面领导。</li>
+          <li><strong>党的领导体现在哪里：</strong>在重大原则问题上坚持正确方向；制定经济社会发展的长远目标和战略规划；贯彻落实党中央关于经济工作的决策部署；明确责任分工、施工图、时间表，确保党中央决策部署落到实处。</li>
+          <li><strong>制度优势转化为治理效能：</strong>完善党领导经济工作的体制机制；研究制定重大战略和发展规划；发挥集中力量办大事的显著优势；发挥中央和地方两个积极性。</li>
+          <li><strong>提高能力和水平：</strong>从讲政治的高度做经济工作，心怀“国之大者”；强化战略思维；提高专业化能力和水平；坚持法治思维；党员干部要敢为善为、善作善成。</li>
+        </ol>
+      </div>
+
+      <div class="card"><h3>四、第3章补漏：民生、反贫困理论、共同富裕的细节</h3>
+        <ol>
+          <li><strong>以人民为中心三层：</strong>发展为了人民、发展依靠人民、发展成果由人民共享。材料题出现就业、教育、社保、医疗、养老、住房、托幼，都可以往这里靠。</li>
+          <li><strong>民生定位：</strong>民生是人民幸福之基、社会和谐之本。增进民生福祉是发展的根本目的。</li>
+          <li><strong>改善民生的抓手：</strong>紧紧抓住人民最关心最直接最现实的利益问题，解决群众的操心事、烦心事、揪心事，既尽力而为，又量力而行。</li>
+          <li><strong>中国特色反贫困理论七个坚持：</strong>坚持党的领导；坚持以人民为中心的发展思想；坚持发挥我国社会主义制度能够集中力量办大事的政治优势；坚持精准扶贫方略；坚持调动广大贫困群众积极性、主动性、创造性；坚持弘扬和衷共济、团结互助美德；坚持求真务实、较真碰硬。</li>
+          <li><strong>共同富裕不是平均主义：</strong>共同富裕是全体人民共同富裕，是人民群众物质生活和精神生活都富裕，不是少数人的富裕，也不是整齐划一的平均主义。</li>
+        </ol>
+      </div>
+
+      <div class="card"><h3>五、第5章补漏：全面深化改革开放的三段式</h3>
+        <ol>
+          <li><strong>第5章三条主线：</strong>改革开放是大踏步赶上时代的重要法宝；经济体制改革是全面深化改革的重点；坚定不移扩大高水平对外开放。</li>
+          <li><strong>改革开放的重要性：</strong>改革开放是中国人民和中华民族发展史上一次伟大革命，是社会主义现代化建设的动力源泉，是当代中国大踏步赶上时代的重要法宝。</li>
+          <li><strong>新时代全面深化改革成就：</strong>经济发展实现质的有效提升和量的合理增长，科技创新能力显著提升，经济发展的协调性不断增强，绿色发展迈出坚实步伐，高水平对外开放格局加快形成，人民生活得到全方位改善。</li>
+          <li><strong>经济体制改革为何是重点：</strong>经济体制改革对其他方面改革具有重要影响和传导作用，具有牵一发而动全身的作用，必须紧紧抓住经济体制改革这个“牛鼻子”。</li>
+          <li><strong>高水平对外开放：</strong>开放是中国式现代化的鲜明标识；要以开放促改革促发展，中国开放的大门只会越来越大，构建更高水平开放型经济新体制。</li>
+          <li><strong>开放型经济新体制要求：</strong>稳步扩大制度型开放；深化外贸体制改革；深化外商投资和对外投资管理体制改革；优化区域开放布局；完善推进高质量共建“一带一路”机制。</li>
+        </ol>
+      </div>
+
+      <div class="card"><h3>六、第6章补漏：新发展理念不要只背五个词，要会解释</h3>
+        <ol>
+          <li><strong>第6章三条主线：</strong>新发展理念是我国经济发展的指导原则；崇尚创新、注重协调、倡导绿色、厚植开放、推进共享；把新发展理念贯彻到经济社会发展全过程各领域。</li>
+          <li><strong>新发展理念提出背景：</strong>新发展理念是新时代我们党深刻总结国内外发展经验教训、深刻分析国内外发展大势、针对我国发展中的突出矛盾和问题提出的。</li>
+          <li><strong>五大发展理念对应问题：</strong>创新解决发展动力问题；协调解决发展不平衡问题；绿色解决人与自然和谐问题；开放解决发展内外联动问题；共享解决社会公平正义问题。</li>
+          <li><strong>系统性：</strong>创新、协调、绿色、开放、共享五个方面相互贯通、相互促进，是具有内在联系的集合体，不能割裂开来，更不能对立起来。</li>
+          <li><strong>贯彻方法：</strong>从根本宗旨把握新发展理念，从问题导向把握新发展理念，从忧患意识把握新发展理念，一以贯之践行新发展理念。</li>
+          <li><strong>案例记忆：</strong>成都建设践行新发展理念的公园城市示范区，体现绿色发展、高质量发展、高品质生活、高效能治理相结合；成德眉资同城化体现协调发展、区域协同和公共服务共享。</li>
+        </ol>
+      </div>
+
+      <div class="card"><h3>七、第7章补漏：新发展格局要讲“主动权”和“双循环关系”</h3>
+        <ol>
+          <li><strong>第7章三条主线：</strong>把握未来发展主动权的战略部署；以国内大循环为主体、国内国际双循环相互促进；准确把握国内大循环和国内国际双循环的关系。</li>
+          <li><strong>构建新发展格局的背景：</strong>世界百年未有之大变局加速演进，国际力量对比深刻调整，大国博弈日趋激烈，国际环境更加错综复杂，不稳定性不确定性明显增加。</li>
+          <li><strong>不是被动应对：</strong>构建新发展格局不是被迫之举和权宜之计，而是把握发展主动权的先手棋。</li>
+          <li><strong>畅通国内大循环：</strong>要打通生产、分配、流通、消费各环节堵点，破除区域壁垒，防止各地搞自我小循环，真正形成全国统一大市场。</li>
+          <li><strong>乡村与区域：</strong>乡村既是巨大的消费市场，又是巨大的要素市场，是国内大循环的重要组成部分；要全面推进乡村振兴，推动城乡融合发展。</li>
+          <li><strong>国际循环：</strong>构建新发展格局不是封闭的国内单循环，而是开放的国内国际双循环；要提高国际循环质量和水平，促进内需和外需、进口和出口、引进外资和对外投资协调发展。</li>
+        </ol>
+      </div>
+
+      <div class="card"><h3>八、第8章补漏：供给侧结构性改革是本章大考点</h3>
+        <ol>
+          <li><strong>第8章三条主线：</strong>高质量发展的意义与地位；推动质量变革、效率变革、动力变革；统筹扩大内需和深化供给侧结构性改革。</li>
+          <li><strong>高质量发展的定义句：</strong>高质量发展是能够很好满足人民日益增长的美好生活需要的发展，是体现新发展理念的发展，是创新成为第一动力、协调成为内生特点、绿色成为普遍形态、开放成为必由之路、共享成为根本目的的发展。</li>
+          <li><strong>质量变革：</strong>解决发展“好不好”的问题，提升产品、服务、产业、供给体系质量。</li>
+          <li><strong>效率变革：</strong>提高资源配置效率、生产效率和投入产出效率，推动经济发展更有效率。</li>
+          <li><strong>动力变革：</strong>从主要依靠要素投入、规模扩张转向更多依靠创新驱动，提高全要素生产率。</li>
+          <li><strong>供给侧结构性改革的原因：</strong>制约我国经济发展的因素有周期性、总量性的，但主要是结构性的；结构性问题供给和需求两侧都有，但矛盾的主要方面在供给侧。</li>
+          <li><strong>供给侧结构性改革的做法：</strong>从生产端入手，促进产业优化重组，降低企业成本，发展战略性新兴产业和现代服务业，增加公共产品和服务供给。</li>
+          <li><strong>统筹供需：</strong>把实施扩大内需战略同深化供给侧结构性改革有机结合起来，坚持供需两侧协同发力、动态平衡，增强供给与需求的适配性、平衡性。</li>
+        </ol>
+      </div>
+
+      <div class="card"><h3>九、第9章补漏：新质生产力除了定义，还要背体制机制细项</h3>
+        <ol>
+          <li><strong>第9章三条主线：</strong>高质量发展需要新的生产力理论来指导；新质生产力本质是先进生产力；健全因地制宜发展新质生产力体制机制。</li>
+          <li><strong>新质生产力意义：</strong>新质生产力已经在实践中形成并展示出对高质量发展的强劲推动力、支撑力，发展新质生产力是推动高质量发展的内在要求和重要着力点。</li>
+          <li><strong>核心要素：</strong>科技创新特别是原创性、颠覆性科技创新，是发展新质生产力的核心要素。</li>
+          <li><strong>现代化产业体系机制：</strong>健全传统产业优化升级体制机制；完善推动战略性新兴产业发展政策和治理体系；建立未来产业投入增长机制。</li>
+          <li><strong>科技自立自强机制：</strong>健全新型举国体制，强化国家战略科技力量，推动关键核心技术攻关。</li>
+          <li><strong>生产要素集聚：</strong>促进劳动、知识、技术、管理、资本、数据等先进生产要素向发展新质生产力集聚。</li>
+          <li><strong>实体经济和数字经济融合：</strong>数字经济是推动新质生产力发展的重要引擎，实体经济和数字经济深度融合是培育和发展新质生产力的有力抓手。</li>
+          <li><strong>绿色低碳发展机制：</strong>新质生产力本身就是绿色生产力，要加快发展方式绿色转型，健全绿色低碳发展机制。</li>
+        </ol>
+      </div>
+
+      <div class="card"><h3>十、第13章补漏：经济全球化要从“趋势—治理—一带一路”三层答</h3>
+        <ol>
+          <li><strong>第13章三条主线：</strong>经济全球化是人类社会发展的必经之路；引导经济全球化朝着正确方向发展；高质量共建“一带一路”。</li>
+          <li><strong>经济全球化概念：</strong>生产要素突破国家界限在全球范围内流动和配置，具体表现为贸易自由化程度提高、金融国际化趋势增强、全球生产经营网络形成等。</li>
+          <li><strong>为什么是必经之路：</strong>经济全球化是社会生产力发展的客观要求和科技进步的必然结果，促进生产力发展、生产社会化程度提高、各国经济相互依赖加深和全球资源配置效率提升。</li>
+          <li><strong>辩证看待经济全球化：</strong>经济全球化带来机遇，也带来发展失衡、治理困境等问题，不能因噎废食，而要引导其朝着正确方向发展。</li>
+          <li><strong>正确方向：</strong>推动经济全球化朝着开放、包容、普惠、平衡、共赢方向发展。</li>
+          <li><strong>全球经济治理观：</strong>倡导平等、开放、合作、共享的全球经济治理观，坚持真正的多边主义，维护以联合国为核心的国际体系、以国际法为基础的国际秩序、以世界贸易组织为核心的多边贸易体制。</li>
+          <li><strong>一带一路定位：</strong>共建“一带一路”是构建人类命运共同体的实践平台，是深受欢迎的国际公共产品和国际合作平台。</li>
+          <li><strong>一带一路八项行动可记关键词：</strong>开放型世界经济、立体互联互通网络、务实合作、绿色发展、科技创新、民间交往、廉洁之路、完善合作机制。</li>
+        </ol>
+      </div>
+
+    </div>
+  </section>
+
+
+  <section class="section" id="last">
+    <div class="section-header"><div class="section-title">
+      <svg viewBox="0 0 80 80"><circle cx="40" cy="42" r="25" fill="#17120f"/><path d="M23 25 L33 9 L38 30 Z" fill="#17120f"/><path d="M57 25 L47 9 L42 30 Z" fill="#17120f"/><rect x="18" y="58" width="44" height="12" rx="6" fill="#d8aa4b"/><path d="M40 25 L40 45 L55 45" stroke="#fff8ec" stroke-width="5" fill="none" stroke-linecap="round"/></svg>
+      <h2>考前速背</h2></div></div>
+    <div class="section-body" contenteditable="true">
+      <div class="card"><h3>最像考点的名词解释</h3>
+        <ol><li><strong>中国式现代化</strong>：中国共产党领导的社会主义现代化。</li><li><strong>新发展理念</strong>：创新、协调、绿色、开放、共享。</li><li><strong>新发展格局</strong>：国内大循环为主体、国内国际双循环相互促进。</li><li><strong>高质量发展</strong>：首要任务、必然要求、新时代的硬道理。</li><li><strong>新质生产力</strong>：技术革命性突破、生产要素创新性配置、产业深度转型升级；高科技、高效能、高质量；全要素生产率大幅提升。</li><li><strong>经济全球化</strong>：生产要素突破国家界限在全球范围内流动和配置。</li></ol>
+      </div>
+      <div class="card"><h3>最像简答题的“几个点”</h3>
+        <ol><li>中国式现代化的<strong>五个中国特色</strong>。</li><li>中国式现代化的<strong>本质要求</strong>。</li><li>推进中国式现代化的<strong>重大原则</strong>。</li><li>新发展理念的<strong>五个内涵</strong>。</li><li>高质量发展的<strong>四个必须</strong>。</li><li>因地制宜发展新质生产力的<strong>五个体制机制</strong>。</li><li>构建更高水平开放型经济新体制的<strong>五项要求</strong>。</li></ol>
+      </div>
+    </div>
+  </section>
+
+  <footer>复习冒险版 · 可编辑 HTML · 小黑插画风 · 内嵌 SVG · 无外链资源</footer>
+</main>
+</div>
+<div id="editHint">编辑模式已开启：正文可直接修改</div>
+
+<script>
+(function(){
+ const KEY="xjp_econ_review_adventure_v5_corecheck";
+ const editable=document.querySelectorAll('[contenteditable="true"]');
+ const toggle=document.getElementById('toggleEdit'), hint=document.getElementById('editHint');
+ function setEdit(on){editable.forEach(e=>e.setAttribute('contenteditable',on?'true':'false'));document.body.classList.toggle('editing',on);toggle.textContent=on?'关闭编辑模式':'开启编辑模式';hint.style.display=on?'block':'none';}
+ setEdit(false);
+ toggle.onclick=()=>setEdit(!document.body.classList.contains('editing'));
+ document.getElementById('saveBtn').onclick=()=>{localStorage.setItem(KEY,JSON.stringify([...editable].map(e=>e.innerHTML)));alert('已保存到本浏览器。');};
+ const saved=localStorage.getItem(KEY); if(saved){try{JSON.parse(saved).forEach((h,i)=>{if(editable[i]) editable[i].innerHTML=h})}catch(e){}}
+ document.getElementById('resetBtn').onclick=()=>{if(confirm('清除本浏览器保存的修改？')){localStorage.removeItem(KEY);location.reload();}};
+ document.getElementById('downloadBtn').onclick=()=>{setEdit(false);const blob=new Blob(['<!DOCTYPE html>\n'+document.documentElement.outerHTML],{type:'text/html;charset=utf-8'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='习近平经济思想期末复习资料_复习冒险终版.html';document.body.appendChild(a);a.click();URL.revokeObjectURL(a.href);a.remove();};
+ const box=document.getElementById('searchBox');
+ function clearMarks(){document.querySelectorAll('mark').forEach(m=>m.replaceWith(document.createTextNode(m.textContent)));}
+ box.addEventListener('input',()=>{clearMarks();const q=box.value.trim();document.querySelectorAll('.card').forEach(c=>c.classList.remove('hidden'));if(!q)return;document.querySelectorAll('.card').forEach(c=>{if(!c.textContent.includes(q)){c.classList.add('hidden');return;}const walker=document.createTreeWalker(c,NodeFilter.SHOW_TEXT,{acceptNode(n){return n.nodeValue.includes(q)?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_SKIP}});let nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);nodes.forEach(n=>{const frag=document.createDocumentFragment();n.nodeValue.split(q).forEach((p,i)=>{if(i){const m=document.createElement('mark');m.textContent=q;frag.appendChild(m)}frag.appendChild(document.createTextNode(p))});n.replaceWith(frag);});});});
+})();
+</script>
+</body>
+</html>
